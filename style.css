@@ -1,0 +1,139 @@
+/* Reset */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo */
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* Cabeçalho */
+
+header{
+    background: linear-gradient(135deg, #0066cc, #004fa3);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1{
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p{
+    font-size: 1.1rem;
+}
+
+/* Seções */
+
+section{
+    width: 90%;
+    max-width: 1000px;
+    margin: 25px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+section h2{
+    color: #0066cc;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #0066cc;
+    padding-bottom: 8px;
+}
+
+section h3{
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #004fa3;
+}
+
+section p{
+    margin-bottom: 15px;
+}
+
+/* Listas */
+
+ul,
+ol{
+    margin-left: 25px;
+    margin-top: 10px;
+}
+
+li{
+    margin-bottom: 8px;
+}
+
+/* Tabela */
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th,
+table td{
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+table th{
+    background-color: #0066cc;
+    color: white;
+}
+
+/* Cards */
+
+.card{
+    background-color: #eef5ff;
+    border-left: 5px solid #0066cc;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.warning{
+    background-color: #fff3cd;
+    border-left-color: #ff9800;
+}
+
+/* Rodapé */
+
+footer{
+    background-color: #0066cc;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Responsividade */
+
+@media (max-width: 768px){
+
+    header h1{
+        font-size: 2rem;
+    }
+
+    section{
+        width: 95%;
+        padding: 20px;
+    }
+
+    table{
+        display: block;
+        overflow-x: auto;
+    }
+}
